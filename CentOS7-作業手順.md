@@ -12,8 +12,8 @@ mysql -uroot -pxxxxx
 
 ## パスワード変更
 
-ログイン後、 set PASSWORD=PASSWORD("NEWPASSOWRD")
-set PASSWORD=PASSWORD('P@ssw0rd')
+ログイン後、 
+`set PASSWORD=PASSWORD("NEWPASSOWRD")`
 
 ## database 作成
 
